@@ -14,6 +14,3 @@ Calculate math expressions and graph equations instantly in your browser.
 - mathjs (expression evaluation)
 - Chart.js + react-chartjs-2 (graphing)
 
-## License
-
-MIT

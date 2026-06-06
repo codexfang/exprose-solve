@@ -10,7 +10,7 @@ export function ResultCard({ result }: ResultCardProps) {
       <h2 className="text-lg font-semibold text-slate-900">Answer</h2>
 
       {hasResult ? (
-        <p className="mt-4 break-all text-4xl font-semibold tracking-tight text-slate-900 sm:text-5xl">
+        <p className="mt-4 break-all text-4xl font-semibold tracking-tight bg-gradient-to-r from-blue-600 via-indigo-600 to-violet-600 text-gradient sm:text-5xl">
           {result}
         </p>
       ) : (
